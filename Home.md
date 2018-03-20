@@ -1,6 +1,8 @@
 Ejercicios Java.
 1º Año Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Web.
 
+Todos los proyectos que contienen interfaces, estan compilados y desarrollados en <a href="https://netbeans.org/">NetBeans</a>
+
 <h1>Indice</h1>
 
 <h3><a href="https://github.com/victorst79/DAW-Java-Works/wiki/Practica-0">Practica 0</a></h3>

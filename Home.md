@@ -15,6 +15,19 @@ Ejercicios Java.
 	<li>Circulo</li>
 	<li>Carta</li>
 	<li>UrnaTrampa</li>
+	<li>Cilindro</li>
+	<li>Bombo</li>
+</ul>
+
+<h3><a href="https://github.com/victorst79/DAW-Java-Works/wiki/Practica-2">Practica 2</a></h3>
+<ul>
+	<li>Vehiculo</li>
+	<li>Coche</li>
+	<li>Avion</li>
+	<li>Sumergible</li>
+	<li>CocheAcuatico</li>
+</ul>
+
 <h3><a href="https://github.com/victorst79/DAW-Java-Works/wiki/Practica-3">Practica 3</a></h3>
 <ul>
 	<li>Lista</li>
@@ -31,16 +44,4 @@ Ejercicios Java.
 			<li>Reptiles</li>
 			<li>Aves</li>
 		</ul>
-</ul>
-	<li>Cilindro</li>
-	<li>Bombo</li>
-</ul>
-
-<h3><a href="https://github.com/victorst79/DAW-Java-Works/wiki/Practica-2">Practica 2</a></h3>
-<ul>
-	<li>Vehiculo</li>
-	<li>Coche</li>
-	<li>Avion</li>
-	<li>Sumergible</li>
-	<li>CocheAcuatico</li>
 </ul>

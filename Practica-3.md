@@ -50,13 +50,20 @@ Haced un programa para comprobar el funcionamiento de dicha clase.
 
 Con esta clase realizad un programa para jugar a las siete y media con el ordenador.
 
-8. Se tiene la clase SerVivo. Para todo ser vivo sabemos el nombre científico y el nombre vulgar. Además se le puede preguntar descríbete() y pondrá una descripción completa de las características que tiene. Los nombres se deben poder modificar en cualquier momento con los métodos apropiados.
-Sabemos que los seres vivos se pueden dividir en dos grandes grupos: Animales y Vegetales. Los animales tienen la característica de movilidad de la que no gozan los vegetales, es por ello que al describirse, los animales dicen puede moverse mientras que los vegetales dicen no puede moverse como descripción adicional.
-Los animales tienen un número de patas que se indican al crearse. Este número de patas se puede mostrar y modificar en cualquier momento y aparece cuando se llama a descríbete().
+8. Se tiene la clase **SerVivo**. Para todo ser vivo sabemos el nombre científico y el nombre vulgar. Además se le puede preguntar `descríbete()` y pondrá una descripción completa de las características que tiene. Los nombres se deben poder modificar en cualquier momento con los métodos apropiados.
+
+Sabemos que los seres vivos se pueden dividir en dos grandes grupos: **Animales** y **Vegetales**. Los animales tienen la característica de movilidad de la que no gozan los vegetales, es por ello que al describirse, los animales dicen puede moverse mientras que los vegetales dicen no puede moverse como descripción adicional.
+
+Los animales tienen un número de patas que se indican al crearse. Este número de patas se puede mostrar y modificar en cualquier momento y aparece cuando se llama a `descríbete()`.
+
 Los vegetales tienen un numero de partes que varía de unos a otros (raices, tallo, hojas, etc). Al crear el vegetal se da el número de partes y una descripción de cada una de las partes (usar un array de String).
-Estas partes pueden ser mostradas en cualquier momento y aparecen cuando se llama a descríbete().
-Los animales pueden dividirse a su vez en Mamiferos, Reptiles y Aves. Todos ellos muestran en descríbete() la familia a la que pertenecen.
+
+Estas partes pueden ser mostradas en cualquier momento y aparecen cuando se llama a `descríbete()`.
+
+Los animales pueden dividirse a su vez en **Mamiferos**, **Reptiles** y **Aves**. Todos ellos muestran en `descríbete()` la familia a la que pertenecen.
+
 Todos los mamíferos tienen cuatro patas que no pueden modificarse nunca.
 Los reptiles tienen la característica de sangre fría que los distingue del resto de familias.
 Las aves pueden volar.
+
 Implementad toda la jerarquía de clases y comprobar su funcionamiento.

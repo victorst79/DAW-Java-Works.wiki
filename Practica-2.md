@@ -13,14 +13,12 @@
 	- `imprimeEstado()`: visualizará por la consola que es un vehículo que estará arrancado o no, de coordenadas las que sea y dirección la que corresponda.
 
 A partir de esta clase cread las clases **Coche** y **Avion** . De un coche nos interesa además conocer su modelo, matricula y color. Deberá tener su correspondiente constructor. También tendrá métodos get que nos devuelvan el modelo, matricula y color y un método `imprimeEstado()` que visualice por la consola todas las características del objeto coche. De un avión nos interesa conocer su altura (coordenada z) y si esta despegado o no. Tendrá su constructor por defecto. Además deberá tener la siguiente interfaz:
-
 	- `despegar()`: cambiará el estado del avión a despegado true y pondrá z a 1. Para ello el avión deberá estar arrancado.
 	- `subir()`: si el avión ha despegado incrementará z en 1.
 	- `subir(int n)`: si el avión ha despegado incrementará z en n.
 	- `bajar()`: si el avión ha despegado decrementará z en 1, siempre que la nueva posición no sea menor que 0.
 	- `bajar(int n)`: si el avión ha despegado decrementará z en n, siempre que la nueva posición no sea menor que 0.
 	- `imprimeEstado()`: visualizará por la consola que es un avión y las características del mismo.
-
 Definid la interface **Sumergible** con la siguiente interfaz:
 
 	- `cambioDeMedio()`: cambia de medio, de agua a tierra y viceversa. Para ello z debe ser igual a 0.

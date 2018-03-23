@@ -47,3 +47,15 @@ Todos los proyectos que contienen interfaces, estan compilados y desarrollados e
 			<li>Aves</li>
 		</ul>
 </ul>
+
+<h3><a href="">Practica 4</a></h3>
+<ul>
+	<li>
+		<h3>Interface01</h3>
+		<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface01.png"><
+	</li>	
+	<li>
+		<h3>Interface02</h3>
+		<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface02.png">
+	</li>		
+</ul>

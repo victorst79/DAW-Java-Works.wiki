@@ -48,7 +48,7 @@ Todos los proyectos que contienen interfaces, estan compilados y desarrollados e
 		</ul>
 </ul>
 
-<h3><a href="">Practica 4</a></h3>
+<h3><a href="https://github.com/victorst79/DAW-Java-Works/wiki/Practica-4">Practica 4</a></h3>
 <ul>
 	<li>
 		<h3>Interface01</h3>
@@ -57,5 +57,17 @@ Todos los proyectos que contienen interfaces, estan compilados y desarrollados e
 	<li>
 		<h3>Interface02</h3>
 		<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface02.png">
-	</li>		
+	</li>
+	<li>
+		<h3>Interface03</h3>
+		<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface03.png">
+	</li>
+	<li>
+		<h3>Interface04</h3>
+		<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface04.png">
+	</li>
+	<li>
+		<h3>Interface05</h3>
+		<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface05.png">
+	</li>
 </ul>

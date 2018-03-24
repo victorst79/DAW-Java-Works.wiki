@@ -9,8 +9,8 @@
 <img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/pract5-02.png">
 
 
-- Cada vez que modifiquemos el contenido de alguno de los _Choice_, se debe modificar, convenientemente, el valor de la _Scrollbar_. Esta tomará valores comprendidos entre 1 y 365.
-- Cada vez que modifiquemos el valor de la _Scrollbar_, se debe modificar, convenientemente, el valor de los _Choice_.
+- Cada vez que modifiquemos el contenido de alguno de los _Choice_ , se debe modificar, convenientemente, el valor de la _Scrollbar_ . Esta tomará valores comprendidos entre 1 y 365.
+- Cada vez que modifiquemos el valor de la _Scrollbar_ , se debe modificar, convenientemente, el valor de los _Choice_ .
 - Al pulsar el botón Resetear se deben restaurar los valores por defecto, a saber, _ChoiceDia_ a 1; _ChoiceMes_ a Enero; y _Scrollbar_ a 1.
 
 ***

@@ -45,6 +45,7 @@
 
 <h3>Interface10</h3>
 <img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface10.png">
+
 Haced un programa para calcular la nómina de un trabajador, utilizando el siguiente GUI, sabiendo que:
 - El sueldo base, que se introducirá desde teclado, hay que incrementarlo en 30 euros por trienio
 - Si es jefe de dpto. tiene un plus de 42 euros

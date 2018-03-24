@@ -61,3 +61,13 @@ Haced un programa para calcular la nómina de un trabajador, utilizando el sigui
 
 <h3>Interface12</h3>
 <img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface12.png">
+
+***
+
+<h3>Interface13</h3>
+<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface13.png">
+
+***
+
+<h3>Interface14</h3>
+<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/Interface14.png">

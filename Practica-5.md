@@ -23,7 +23,7 @@ Diseñad el siguiente GUI, utilizando NetBeans, con componentes del AWT, para si
 <img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/pract5-03.png">
 
 
-- El botón añadir nos permitirá la introducción de un nuevo tema preparado, mediante una ventana de _Dialog_, añadiéndolo al _List _de temas preparados.
-- El botón nuevo limpiará los dos _List _y los dos _TextField_, “nº temas oposición” y “probabilidad”, para comenzar una nueva simulación.
+- El botón añadir nos permitirá la introducción de un nuevo tema preparado, mediante una ventana de _Dialog_, añadiéndolo al _List_ de temas preparados.
+- El botón nuevo limpiará los dos _List_ y los dos _TextField_, “nº temas oposición” y “probabilidad”, para comenzar una nueva simulación.
 - El botón simular, simulará la extracción de tres temas distintos, de los posibles, añadiéndolos al _List_ de temas obtenidos.
 - El botón generar, obtendrá la probabilidad que tendría el opositor de que le salga, al menos, uno de los temas preparados. Para ello repetiremos el proceso de extracción de temas un número elevado de veces y contaremos cuantos casos favorables se han obtenido.

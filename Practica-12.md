@@ -36,3 +36,6 @@ Crear un reloj con el siguiente funcionamiento:
 
 En ningun momento del programa el hilo se mata.
 El hilo se inicia a la par que se ejecute el programa.
+
+- EXTRA
+<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/pract12eExtra.png">

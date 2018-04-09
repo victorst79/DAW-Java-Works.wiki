@@ -4,7 +4,7 @@ Usando modelo, vista, controlador. Y basandose en la interfaz de la Practica 7, 
 
 Dentro de la carpeta del proyecto añadir [SQLite](https://sqlite.org/index.html) para trabajar sobre la base de datos del proyecto.
 
-La base de datos necesaria es _Agenda.s3db_ , con la siguiente estructura.
+La base de datos necesaria es _Agenda.s3db_ , con la siguiente estructura:
 
 <table>
 	<tr>

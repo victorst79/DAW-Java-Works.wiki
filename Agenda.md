@@ -4,9 +4,23 @@ Usando modelo, vista, controlador. Y basandose en la interfaz de la Practica 7, 
 
 Dentro de la carpeta del proyecto añadir [SQLite](https://sqlite.org/index.html) para trabajar sobre la base de datos del proyecto.
 
+La base de datos necesaria es _Agenda.s3db_ , con la siguiente estructura.
+
 <table>
 	<tr>
-		<td>1</td>
-		<td>2</td>
+		<td>nombre</td>
+		<td>direccion</td>
+		<td>localidad</td>
+		<td>telefono</td>
+		<td>correo</td>
+		<td>edad</td>
+	</tr>
+	<tr>
+		<td>VARCHAR(50)</td>
+		<td>VARCHAR(50)</td>
+		<td>VARCHAR(50)</td>
+		<td>VARCHAR(50)</td>
+		<td>VARCHAR(50)</td>
+		<td>INT</td>
 	</tr>
 </table>

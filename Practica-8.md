@@ -17,7 +17,9 @@
 		<td>VARCAHAR(15)</td>
 	</tr>
 </table>
+
 ## TABLA INFRACCIONES
+
 <table>
 	<tr>
 		<td>codigoInfraccion</td>
@@ -30,7 +32,9 @@
 		<td>INT</td>
 	</tr>
 </table>
+
 ## TABLAS MULTAS
+
 <table>
 	<tr>
 		<td>codigoCoche</td>

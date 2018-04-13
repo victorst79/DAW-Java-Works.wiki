@@ -47,3 +47,17 @@
 		<td>VARCHAR(10)</td>
 	</tr>
 </table>
+
+Diseñar la siguiente interfaz:
+
+<img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/pract8.png">
+
+- Cuando se abre el formulario debe rellenar el jComboBox con todos los nombres
+de los conductores y visualizar en el jPanel los datos del coche del conductor
+inicialmente seleccionado.
+- Cada vez que se seleccione un nuevo conductor, en el jComboBox, debe
+visualizar en el jPanel los datos de su coche.
+- Cuando se pulse el botón Consultar debe visualizar en el jTable las infracciones
+cometidas por el conductor seleccionado, junto con las fechas y penalizaciones de
+las mismas.
+- Cuando se pulse el botón Salir, debe cerrar el formulario.

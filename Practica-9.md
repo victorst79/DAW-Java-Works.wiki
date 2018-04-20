@@ -45,3 +45,5 @@
 		<td>texto(25)</td>
 	</tr>
 </table>
+
+Con la interfaz mostrada y la base de datos, hacer un programa que calcule el importe de cada linea y un importe total.

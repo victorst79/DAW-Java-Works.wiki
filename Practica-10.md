@@ -1,3 +1,16 @@
+### Jornadas
+
+<table>
+	<tr>
+		<td>jornada</td>
+		<td>fecha</td>
+	</tr>
+	<tr>
+		<td>texto(3)</td>
+		<td>texto(10)</td>
+	</tr>
+</table>
+
 Con la siguiente interfaz la aplicacion debe:
 
 <img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/pract10.png">

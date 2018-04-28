@@ -11,6 +11,64 @@
 	</tr>
 </table>
 
+### Partidos 
+
+<table>
+	<tr>
+		<td>jornada</td>
+		<td>codigoPartido</td>
+		<td>codigoEquipo1</td>
+		<td>codigoEquipo2</td>
+	</tr>
+	<tr>
+		<td>texto(3)</td>
+		<td>texto(2)</td>
+		<td>texto(4)</td>
+		<td>texto(4)</td>
+	</tr>
+</table>
+
+### Puntuaciones
+<table>
+	<tr>
+		<td>codigoJornada</td>
+		<td>codigoPartido</td>
+		<td>codigoEquipo</td>
+		<td>intentos1</td>
+		<td>canastas1</td>
+		<td>intentos2</td>
+		<td>canastas2</td>
+		<td>intentos3</td>
+		<td>canastas3</td>
+	</tr>
+	<tr>
+		<td>texto(3)</td>
+		<td>texto(2)</td>
+		<td>texto(4)</td>
+		<td>int</td>
+		<td>int</td>
+		<td>int</td>
+		<td>int</td>
+		<td>int</td>
+		<td>int</td>
+	</tr>
+</table>
+
+### Equipos
+
+<table>
+	<tr>
+		<td>id</td>
+		<td>codigoEquipo</td>
+		<td>nombre</td>
+	</tr>
+	<tr>
+		<td>int</td>
+		<td>texto(3)</td>
+		<td>texto</td>
+	</tr>
+</table>
+
 Con la siguiente interfaz la aplicacion debe:
 
 <img src="https://raw.githubusercontent.com/victorst79/DAW-Java-Works/master/img/pract10.png">
